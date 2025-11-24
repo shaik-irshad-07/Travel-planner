@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Route Finder — Travel Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">✈️ <strong>Travel Planner</strong></div>
+    <nav><a href="index.html">Home</a><a href="routes.html">Route Finder</a><a href="about.html">About</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Route Finder</h2>
+      <p class="small">Enter two cities or states (try: Hyderabad, Delhi, Mumbai, Kolkata, Chennai, Bengaluru)</p>
+      <div class="form-grid">
+        <input id="from" placeholder="From (city/state)" />
+        <input id="to" placeholder="To (city/state)" />
+        <select id="mode"><option value="road">By Road</option><option value="flight">By Flight</option></select>
+        <button id="plan" class="btn">Plan Trip</button>
+      </div>
+      <div id="output" class="mt"></div>
+    </section>
+
+    <section class="card mt">
+      <h3>Tips</h3>
+      <ul>
+        <li>For best results use major city names (e.g., Hyderabad, Delhi, Mumbai).</li>
+        <li>To enable live hotels, see README and add API keys.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Travel Planner • Demo project</small>
+  </footer>
+
+  <script src="data/cities.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
